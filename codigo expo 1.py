@@ -22,3 +22,6 @@ print(matriz)
 
 matriz[0].pop(2)
 print(matriz)
+
+matriz[1].pop(1)
+print(matriz)

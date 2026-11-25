@@ -6,7 +6,7 @@ historial.append("github.com")
 
 print("Historial:", historial)
 
-pagina_actual=historial[2]
+pagina_actual=historial[1]
 print ("pagina actual:", pagina_actual)
 
 pagina_salida = historial.pop()

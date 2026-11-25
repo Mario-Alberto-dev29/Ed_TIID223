@@ -13,3 +13,4 @@ print("cola restante:", cola)
 atendido = cola.popleft()
 print(f"Se atendio a: {atendido}")
 print("cola restante:", cola)
+
